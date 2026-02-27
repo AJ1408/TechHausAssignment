@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-class Problem1 {
+class PatternPrinter {
     
     public void printPattern(int n) {
         if (n < 1) {
@@ -19,11 +19,11 @@ class Problem1 {
     }
 }
 
-public class Main {
+public class Problem1 {
     
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        Problem1 printer = new Problem1();
+        PatternPrinter printer = new PatternPrinter();
         
             System.out.print("Enter a positive integer: ");
             int n = scanner.nextInt();
